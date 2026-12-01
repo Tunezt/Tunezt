@@ -14,8 +14,6 @@ CGPA 3.81 · Dean's List six times · full-time intern from 25 Jan 2027
   </picture>
 </a>
 
-<br><br>
-
 <sub>My projects, work and CV live on my site, not here.</sub>
 
 </div>
