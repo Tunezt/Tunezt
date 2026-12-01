@@ -2,12 +2,20 @@
 
 # Firaz Oscar
 
-Computer Science @ Sunway University · builds with AI
+Final-year Computer Science · Sunway University × Lancaster<br>
+CGPA 3.81 · Dean's List six times · full-time intern from 25 Jan 2027
 
-### 👉 My portfolio lives at **[firazoscar.com](https://firazoscar.com)**
+<br>
 
-<a href="https://firazoscar.com"><img src="https://img.shields.io/badge/Open%20portfolio-firazoscar.com-000000?style=for-the-badge&logoColor=white" alt="Open portfolio: firazoscar.com"></a>
+<a href="https://firazoscar.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/firazoscar.com%20%E2%86%92-f0f6fc?style=for-the-badge">
+    <img alt="Visit my portfolio: firazoscar.com" src="https://img.shields.io/badge/firazoscar.com%20%E2%86%92-0a0a0a?style=for-the-badge">
+  </picture>
+</a>
 
-Projects, work and CV are all there.
+<br><br>
+
+<sub>My projects, work and CV live on my site, not here.</sub>
 
 </div>
